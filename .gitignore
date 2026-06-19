@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# SvelteKit / Vite
+.svelte-kit/
+.vite/
+dist/
+build/
+.output/
+.vercel/
+.netlify/
+
+# Tauri / Rust build output
+src-tauri/target/
+target/
+
+# Tauri generated files
+src-tauri/gen/
+
+# Rust
+Cargo.lock
+*.rs.bk
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local databases / app data
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+
+# Temporary files
+tmp/
+temp/
+.cache/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Codex / local planning notes
+codex-plans/
